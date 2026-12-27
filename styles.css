@@ -1,0 +1,322 @@
+:root {
+  --cream: #fbf7f0;
+  --paper: #fdfaf4;
+  --beige: #e9ded0;
+  --rose: #b98a82;
+  --rose-light: #ddb9ae;
+  --rose-deep: #8c5e56;
+  --brown: #3b2c25;
+  --brown-deep: #2b201b;
+  --serif-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --serif-body: 'EB Garamond', Georgia, 'Times New Roman', serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--brown-deep);
+  color: var(--brown);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Soft photo collage behind the entire page */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 40%, #3d2e27 0%, #241a16 100%);
+}
+
+.backdrop__photo {
+  position: absolute;
+  object-fit: cover;
+  border-radius: 2px;
+  opacity: 0.48;
+  filter: blur(2px) saturate(0.78) sepia(0.14) brightness(0.78);
+  box-shadow: 0 20px 60px rgba(15, 9, 6, 0.45);
+}
+
+.backdrop__photo--1 {
+  top: -5%;
+  left: -4%;
+  width: 34vw;
+  height: 46vh;
+  transform: rotate(-3deg);
+}
+
+.backdrop__photo--2 {
+  top: 4%;
+  right: -3%;
+  width: 24vw;
+  height: 48vh;
+  transform: rotate(2.5deg);
+}
+
+.backdrop__photo--3 {
+  bottom: -6%;
+  left: 4%;
+  width: 25vw;
+  height: 50vh;
+  transform: rotate(2deg);
+}
+
+.backdrop__photo--4 {
+  bottom: -4%;
+  right: 2%;
+  width: 32vw;
+  height: 44vh;
+  transform: rotate(-2.5deg);
+}
+
+.backdrop__photo--5 {
+  top: 34%;
+  left: 38%;
+  width: 24vw;
+  height: 36vh;
+  opacity: 0.26;
+  transform: rotate(1.5deg);
+}
+
+.backdrop__veil {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 50% 45%, rgba(43, 32, 27, 0.76) 0%, rgba(43, 32, 27, 0.42) 55%, rgba(35, 25, 20, 0.68) 100%),
+    linear-gradient(180deg, rgba(43, 32, 27, 0.25) 0%, rgba(43, 32, 27, 0.45) 100%);
+}
+
+main {
+  position: relative;
+  z-index: 1;
+}
+
+/* Full-screen opening */
+.hero {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 4rem 1.5rem;
+  text-align: center;
+}
+
+.hero__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero__title {
+  margin: 0;
+  font-family: var(--serif-display);
+  font-weight: 400;
+  font-style: italic;
+  font-size: clamp(2.4rem, 5.2vw, 3.8rem);
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  color: var(--cream);
+  text-shadow: 0 2px 24px rgba(20, 12, 8, 0.45);
+}
+
+.hero__line {
+  width: 1px;
+  height: 3.5rem;
+  margin-top: 2rem;
+  background: linear-gradient(180deg, rgba(221, 185, 174, 0.6), rgba(221, 185, 174, 0));
+}
+
+/* Decorative divider */
+.ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+}
+
+.ornament::before,
+.ornament::after {
+  content: '';
+  display: block;
+  width: 3.2rem;
+  height: 1px;
+}
+
+.ornament span {
+  display: block;
+  width: 6px;
+  height: 6px;
+  transform: rotate(45deg);
+  border: 1px solid currentColor;
+}
+
+.ornament--light {
+  margin-top: 1.75rem;
+  color: var(--rose-light);
+}
+
+.ornament--light::before,
+.ornament--light::after {
+  background: rgba(251, 247, 240, 0.38);
+}
+
+.ornament--paper {
+  margin-top: 3rem;
+  color: var(--rose);
+  opacity: 0.75;
+}
+
+.ornament--paper::before,
+.ornament--paper::after {
+  background: rgba(185, 138, 130, 0.4);
+}
+
+/* The letter */
+.letter {
+  position: relative;
+  width: min(calc(100% - 2.5rem), 760px);
+  margin: 0 auto clamp(3rem, 9vh, 7rem);
+  padding: clamp(3rem, 7vw, 5.75rem) clamp(1.5rem, 6vw, 5.25rem) clamp(3rem, 6vw, 4.5rem);
+  background: linear-gradient(180deg, var(--paper) 0%, #f9f3e9 100%);
+  border-radius: 2px;
+  box-shadow:
+    0 28px 90px rgba(18, 10, 6, 0.42),
+    0 0 0 1px rgba(185, 138, 130, 0.2);
+}
+
+.letter::before {
+  content: '';
+  position: absolute;
+  inset: 14px;
+  border: 1px solid rgba(185, 138, 130, 0.2);
+  pointer-events: none;
+}
+
+.letter__body p {
+  margin: 0 0 1.45em;
+  font-family: var(--serif-body);
+  font-size: clamp(1.12rem, 1rem + 0.45vw, 1.32rem);
+  font-weight: 400;
+  line-height: 1.85;
+  letter-spacing: 0.005em;
+  color: var(--brown);
+}
+
+.letter__body p:first-child {
+  margin-bottom: 1.7em;
+  font-style: italic;
+  font-size: clamp(1.2rem, 1.08rem + 0.5vw, 1.42rem);
+  color: var(--rose-deep);
+}
+
+.letter__body .letter__signoff {
+  margin-top: 2.3em;
+  margin-bottom: 0;
+  font-style: italic;
+  color: var(--rose-deep);
+}
+
+.letter__signoff span {
+  display: inline-block;
+  margin-top: 0.2em;
+  font-family: var(--serif-display);
+  font-size: 1.6em;
+  color: var(--rose);
+}
+
+/* Minimal fade-in, enabled only when JavaScript is available */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.js .reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+.js .hero__title.reveal {
+  transition-delay: 0.1s;
+}
+
+.js .hero .ornament.reveal {
+  transition-delay: 0.25s;
+}
+
+.js .hero__line.reveal {
+  transition-delay: 0.4s;
+}
+
+@media (max-width: 700px) {
+  .backdrop__photo {
+    opacity: 0.34;
+    filter: blur(3px) saturate(0.75) sepia(0.14) brightness(0.72);
+  }
+
+  .backdrop__photo--1 {
+    width: 60vw;
+    height: 32vh;
+  }
+
+  .backdrop__photo--2 {
+    width: 48vw;
+    height: 30vh;
+  }
+
+  .backdrop__photo--3 {
+    width: 52vw;
+    height: 32vh;
+  }
+
+  .backdrop__photo--4 {
+    width: 58vw;
+    height: 30vh;
+  }
+
+  .backdrop__photo--5 {
+    width: 55vw;
+    height: 28vh;
+    opacity: 0.2;
+  }
+
+  .backdrop__veil {
+    background: rgba(43, 32, 27, 0.62);
+  }
+
+  .letter {
+    width: min(calc(100% - 1.25rem), 760px);
+    padding: 3rem 1.6rem 3.25rem;
+  }
+
+  .letter::before {
+    inset: 8px;
+  }
+
+  .letter__body p {
+    line-height: 1.8;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .js .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

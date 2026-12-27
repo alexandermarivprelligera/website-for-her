@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2b201b">
+  <meta name="description" content="A letter for you.">
+  <title>A letter for you</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!--
+    Photo placeholders: replace img/couple-photo-1.jpg through img/couple-photo-5.jpg
+    with your own photos, keeping the same filenames. No other changes are needed.
+  -->
+  <div class="backdrop" aria-hidden="true">
+    <img class="backdrop__photo backdrop__photo--1" src="img/couple-photo-1.jpg" alt="" loading="eager">
+    <img class="backdrop__photo backdrop__photo--2" src="img/couple-photo-2.jpg" alt="" loading="eager">
+    <img class="backdrop__photo backdrop__photo--3" src="img/couple-photo-3.jpg" alt="" loading="eager">
+    <img class="backdrop__photo backdrop__photo--4" src="img/couple-photo-4.jpg" alt="" loading="eager">
+    <img class="backdrop__photo backdrop__photo--5" src="img/couple-photo-5.jpg" alt="" loading="eager">
+    <div class="backdrop__veil"></div>
+  </div>
+
+  <main>
+    <section class="hero" aria-labelledby="letter-title">
+      <div class="hero__inner">
+        <h1 class="hero__title reveal" id="letter-title">A letter for you</h1>
+        <div class="ornament ornament--light reveal" aria-hidden="true"><span></span></div>
+        <div class="hero__line reveal" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <article class="letter" aria-label="A letter for you">
+      <div class="letter__body">
+        <p class="reveal">To my favorite person, my girl,</p>
+        <p class="reveal">I don't really know how to put everything I feel into words, but I want to try.</p>
+        <p class="reveal">Lately, things have felt different between us. We still talk, but not like we used to. Our conversations have become shorter, our messages fewer, and there's a distance between us that I can feel even through a screen.</p>
+        <p class="reveal">I miss you. I miss how naturally we used to talk about everything and nothing. I miss telling you random things about my day, hearing about yours, sharing little moments, making you laugh, and feeling like I could always come to you. Sometimes, I find myself wanting to tell you something, only to realize that things aren't the same anymore.</p>
+        <p class="reveal">And it hurts knowing that my own actions are the reason we became like this.</p>
+        <p class="reveal">I know I've hurt you. I know I've disappointed you, broken your trust, and given you several reasons to doubt me. I carry the regret of those things every day. There are moments when I wish I could go back and make different decisions, and consider your feelings the way I should have from the beginning.</p>
+        <p class="reveal">But I know I can't change what has already happened. I also know that my regret doesn't automatically make your pain disappear. You have every reason to feel hurt, and I don't expect you to simply forget everything because I'm sorry.</p>
+        <p class="reveal">I'm scared. I'm scared of losing you. I'm scared that the person I used to share almost every part of my day with might eventually become someone I barely get to talk to. I'm scared that the distance between us will continue to grow until there's nothing left of what we once had.</p>
+        <p class="reveal">Because the truth is, I still want you. I want you in my life. I want to share my days with you, make more memories with you, experience new things together, and continue choosing you. I still hope that someday we can find our way back to the closeness we once shared.</p>
+        <p class="reveal">But I understand that wanting those things doesn't mean I can ask you to give them to me right now.</p>
+        <p class="reveal">I don't expect you to trust me immediately. I don't expect you to feel the same way you used to. And I don't want you to feel obligated to respond to this letter or reassure me that everything will be okay.</p>
+        <p class="reveal">I just want you to know that I haven't stopped caring. I haven't stopped appreciating you. I will never stop caring and stop appreciating you. And I haven't forgotten how much happiness you've brought into my life.</p>
+        <p class="reveal">I love you. I miss you. And I'm truly sorry for the ways I've hurt you.</p>
+        <p class="letter__signoff reveal">Always,<br><span>adi</span></p>
+      </div>
+      <div class="ornament ornament--paper reveal" aria-hidden="true"><span></span></div>
+    </article>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
